@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Formulir Evaluasi Pelatihan - PT Delta Prima Lestari</title>
+<style>
+  @page { size: A4; margin: 1.5cm; }
+  body {
+    font-family: Arial, sans-serif;
+    font-size: 11pt;
+    color: #000;
+    margin: 20px;
+  }
+  .header {
+    text-align: center;
+    border-bottom: 2px solid #000;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+  }
+  .header h1 { margin: 0; font-size: 16pt; }
+  .header p { margin: 2px 0; font-size: 10pt; }
+  .doc-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 9pt;
+    margin-bottom: 10px;
+  }
+  h2.title {
+    text-align: center;
+    text-decoration: underline;
+    font-size: 13pt;
+    margin: 15px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+  }
+  table.data td, table.data th {
+    border: 1px solid #000;
+    padding: 6px 8px;
+    vertical-align: middle;
+  }
+  table.info td {
+    padding: 3px 5px;
+    font-size: 11pt;
+  }
+  .center { text-align: center; }
+  .scale { font-size: 10pt; margin: 8px 0; }
+  .scale td { padding: 2px 8px; }
+  .checkbox {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border: 1px solid #000;
+    vertical-align: middle;
+    margin-right: 4px;
+  }
+  .signature {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+  }
+  .sig-box {
+    width: 30%;
+    text-align: center;
+  }
+  .sig-line {
+    border-bottom: 1px solid #000;
+    height: 60px;
+    margin-bottom: 5px;
+  }
+  .section-title {
+    background: #d9d9d9;
+    padding: 4px 8px;
+    font-weight: bold;
+    margin-top: 12px;
+    border: 1px solid #000;
+  }
+  .note {
+    font-size: 9pt;
+    font-style: italic;
+    margin-top: 8px;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>PT DELTA PRIMA LESTARI</h1>
+  <p>Jl. Bina Marga RT 03 RW 05 Desa Sanja, Citeureup - Bogor 16810</p>
+</div>
+
+<div class="doc-info">
+  <span><b>No. Dokumen:</b> FM-HRD-001</span>
+  <span><b>Revisi:</b> 01</span>
+  <span><b>Tanggal Berlaku:</b> ___________</span>
+  <span><b>Halaman:</b> 1 dari 1</span>
+</div>
+
+<h2 class="title">FORMULIR EVALUASI PELATIHAN</h2>
+
+<!-- Data Karyawan -->
+<table class="info">
+  <tr>
+    <td width="20%">Nama Karyawan</td><td width="2%">:</td><td width="35%">..........................................</td>
+    <td width="15%">NIK</td><td>:</td><td>..........................</td>
+  </tr>
+  <tr>
+    <td>Jabatan / Departemen</td><td>:</td><td>..........................................</td>
+    <td>Tanggal Evaluasi</td><td>:</td><td>..........................</td>
+  </tr>
+  <tr>
+    <td>Materi Pelatihan</td><td>:</td><td>..........................................</td>
+    <td>Tanggal Pelatihan</td><td>:</td><td>..........................</td>
+  </tr>
+  <tr>
+    <td>Trainer / Instruktur</td><td>:</td><td>..........................................</td>
+    <td>Durasi Pelatihan</td><td>:</td><td>........... jam</td>
+  </tr>
+  <tr>
+    <td>Nama Penilai (Atasan)</td><td>:</td><td>..........................................</td>
+    <td>Jabatan Penilai</td><td>:</td><td>..........................</td>
+  </tr>
+</table>
+
+<!-- Skala Nilai -->
+<div class="section-title">A. SKALA NILAI</div>
+<table class="scale">
+  <tr>
+    <td><b>0 &ndash; 50</b> &nbsp;( D )</td><td>: Kurang Baik</td>
+    <td><b>61 &ndash; 80</b> ( B )</td><td>: Baik</td>
+  </tr>
+  <tr>
+    <td><b>51 &ndash; 60</b> ( C )</td><td>: Cukup</td>
+    <td><b>81 &ndash; 100</b> ( A )</td><td>: Sangat Baik</td>
+  </tr>
+</table>
+<p class="note"><b>Nilai Minimum Kelulusan (Passing Grade): 70 (Kategori B - Baik)</b></p>
+
+<!-- Faktor Penilaian -->
+<div class="section-title">B. FAKTOR PENILAIAN</div>
+<table class="data">
+  <thead>
+    <tr style="background:#d9d9d9;">
+      <th width="6%">No.</th>
+      <th width="44%">Faktor &ndash; faktor Penilaian</th>
+      <th width="15%">Bobot (%)</th>
+      <th width="15%">Nilai (0-100)</th>
+      <th width="20%">Nilai Tertimbang</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td class="center">1</td><td>Pemahaman terhadap Pelatihan</td><td class="center">15%</td><td></td><td></td></tr>
+    <tr><td class="center">2</td><td>Penerapan dalam Pekerjaan</td><td class="center">25%</td><td></td><td></td></tr>
+    <tr><td class="center">3</td><td>Produktivitas</td><td class="center">20%</td><td></td><td></td></tr>
+    <tr><td class="center">4</td><td>Efisiensi</td><td class="center">15%</td><td></td><td></td></tr>
+    <tr><td class="center">5</td><td>Kerja sama</td><td class="center">15%</td><td></td><td></td></tr>
+    <tr><td class="center">6</td><td>Pre-Test</td><td class="center">5%</td><td></td><td></td></tr>
+    <tr><td class="center">7</td><td>Post-Test</td><td class="center">5%</td><td></td><td></td></tr>
+    <tr style="background:#f2f2f2;">
+      <td colspan="2" class="center"><b>TOTAL NILAI AKHIR</b></td>
+      <td class="center"><b>100%</b></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td colspan="2" class="center"><b>Peningkatan Pre-Test &rarr; Post-Test</b></td>
+      <td colspan="3">.......... % &nbsp; <i>(Standar minimum kenaikan: 20%)</i></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- Kesimpulan -->
+<div class="section-title">C. KESIMPULAN EVALUASI</div>
+<table class="data">
+  <tr>
+    <td width="50%">
+      <span class="checkbox"></span> <b>LULUS</b> &mdash; Kompeten menjalankan tugas<br>
+      <span style="font-size:9pt;">(Nilai akhir &ge; 70 &amp; Post-Test naik &ge; 20%)</span>
+    </td>
+    <td width="50%">
+      <span class="checkbox"></span> <b>LULUS BERSYARAT</b> &mdash; Perlu pendampingan<br>
+      <span style="font-size:9pt;">(Nilai 60 &ndash; 69, ada faktor di bawah standar)</span>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <span class="checkbox"></span> <b>TIDAK LULUS</b> &mdash; Wajib pelatihan ulang
+      <span style="font-size:9pt;">(Nilai akhir &lt; 60 atau ada faktor &lt; 50)</span>
+    </td>
+  </tr>
+</table>
+
+<!-- Tindak Lanjut -->
+<div class="section-title">D. TINDAK LANJUT</div>
+<table class="data">
+  <tr>
+    <td width="50%">
+      <span class="checkbox"></span> Penugasan langsung sesuai kompetensi<br>
+      <span class="checkbox"></span> On-the-Job Training selama ......... hari<br>
+      <span class="checkbox"></span> Mentoring oleh: ............................<br>
+      <span class="checkbox"></span> Pelatihan ulang, jadwal: .................
+    </td>
+    <td width="50%">
+      <span class="checkbox"></span> Rotasi / penyesuaian tugas<br>
+      <span class="checkbox"></span> Coaching khusus oleh atasan<br>
+      <span class="checkbox"></span> Pelatihan lanjutan (advance):<br>
+      &nbsp;&nbsp;&nbsp;............................................<br>
+      <span class="checkbox"></span> Lain-lain: .....................................
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <b>Catatan / Rekomendasi Atasan:</b><br><br>
+      ..............................................................................................................................<br><br>
+      ..............................................................................................................................<br><br>
+      ..............................................................................................................................
+    </td>
+  </tr>
+</table>
+
+<!-- Verifikasi Efektivitas -->
+<div class="section-title">E. VERIFIKASI EFEKTIVITAS PELATIHAN (Diisi 1 - 3 bulan setelah pelatihan)</div>
+<table class="data">
+  <tr>
+    <th width="6%">No.</th>
+    <th width="50%">Aspek Verifikasi</th>
+    <th width="22%">Hasil Observasi</th>
+    <th width="22%">Tanggal &amp; Paraf</th>
+  </tr>
+  <tr><td class="center">1</td><td>Karyawan menerapkan materi pelatihan di pekerjaan</td><td class="center">Ya / Tidak</td><td></td></tr>
+  <tr><td class="center">2</td><td>Terjadi peningkatan kinerja yang terukur</td><td class="center">Ya / Tidak</td><td></td></tr>
+  <tr><td class="center">3</td><td>Tidak ditemukan pengulangan kesalahan / NC terkait materi</td><td class="center">Ya / Tidak</td><td></td></tr>
+  <tr>
+    <td colspan="2"><b>Kesimpulan Efektivitas:</b></td>
+    <td colspan="2">
+      <span class="checkbox"></span> Efektif &nbsp;&nbsp;
+      <span class="checkbox"></span> Tidak Efektif (perlu re-training)
+    </td>
+  </tr>
+</table>
+
+<!-- Tanda Tangan -->
+<p style="margin-top:20px;">Bogor, ........................................</p>
+<div class="signature">
+  <div class="sig-box">
+    <p>Dibuat oleh,<br>(Penilai / Atasan Langsung)</p>
+    <div class="sig-line"></div>
+    <p>(.................................)</p>
+  </div>
+  <div class="sig-box">
+    <p>Diperiksa oleh,<br>(HRD)</p>
+    <div class="sig-line"></div>
+    <p>(.................................)</p>
+  </div>
+  <div class="sig-box">
+    <p>Disahkan oleh,<br>(Manajemen)</p>
+    <div class="sig-line"></div>
+    <p>(.................................)</p>
+  </div>
+</div>
+
+</body>
+</html>
